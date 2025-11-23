@@ -1,0 +1,17 @@
+export default function HeroSection() {
+    return (
+        <section className="py-24 px-6">
+            <div className="bg-black/80 w-full p-12 shadow-xl text-center border border-pink-200/40">
+                <h1 className="text-5xl font-bold mb-4 text-pink-200 drop-shadow-md">
+                    Hi! Im Abigail
+                </h1>
+                <p className="text-pink-100/80 text-lg leading-relaxed">
+                    I craft multimedia content with a focus on animation, video editing, and design.
+                    Browse my work and services below.
+                </p>
+            </div>
+        </section>
+    );
+}
+
+
